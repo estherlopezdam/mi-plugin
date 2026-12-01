@@ -1,0 +1,7 @@
+{
+  "name": "mi-marketplace",
+  "owner": { "name": "Esther Lopez Perez" },
+  "plugins": [
+    { "name": "mi-plugin", "source": "./" }
+  ]
+}
